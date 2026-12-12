@@ -14,7 +14,7 @@ allocation, liquidity and risk decisions.
 | Fund selection and due diligence across PE, private debt, VC and infrastructure | Strategic asset allocation and portfolio construction | Alternative data for alternative assets |
 | Cash-flow forecasting, commitment pacing, J-curve | Black-Litterman, risk parity, factor models | Machine learning on fund data and text (NLP on GP reports) |
 | PME, secondaries pricing, NAV de-smoothing | VaR, Expected Shortfall, volatility modelling, robust backtesting | Working paper on private capital and quantitative methods |
-| [**private-markets-analytics →**](https://github.com/simogenna/private-markets-analytics) | **quant-portfolio-research** *(in progress)* | **alt-data-private-capital** *(in progress)* |
+| [**private-markets-analytics →**](https://github.com/simogenna/private-markets-analytics) | **quant-portfolio-research** *(https://github.com/simogenna/quant-portfolio-research)* | **alt-data-private-capital** *(https://github.com/simogenna/alt-data-private-capital)* |
 
 ### Toolkit
 
