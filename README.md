@@ -1,20 +1,35 @@
 ## Simone Genna
 **Investment Analyst · Private Markets · Quantitative Portfolio Strategy**
 
+I work where private capital meets quantitative finance. In the CIO Office of a €1.6bn
+Italian endowment I cover private equity, private debt, venture capital and
+infrastructure alongside the liquid portfolio: manager selection and due diligence,
+commitment planning, liquidity and risk reporting to the board. I build the models
+those decisions rest on.
+
 **Focus:** private markets cash-flow modelling · portfolio construction ·
 quantitative analysis & machine learning · alternative data for alternative assets
 
-I sit where private capital meets quantitative finance. In the CIO Office of a €1.6bn
-multi-asset endowment I cover private equity, private debt, venture capital and
-infrastructure alongside the liquid portfolio, and I build the models behind
-allocation, liquidity and risk decisions.
+### What I build, and why
+
+Private assets are where data are scarcest: cash flows arrive irregularly, NAVs are
+smoothed and reported months late. My projects follow one line of work, from the tools an
+allocator needs every day to the research questions behind them.
 
 | 🏦 Private Markets | 📈 Quant & Portfolio Strategy | 🔬 Research & Machine Learning |
 |---|---|---|
-| Fund selection and due diligence across PE, private debt, VC and infrastructure | Strategic asset allocation and portfolio construction | Alternative data for alternative assets |
-| Cash-flow forecasting, commitment pacing, J-curve | Black-Litterman, risk parity, factor models | Machine learning on fund data and text (NLP on GP reports) |
-| PME, secondaries pricing, NAV de-smoothing | VaR, Expected Shortfall, volatility modelling, robust backtesting | Working paper on private capital and quantitative methods |
-| [**private-markets-analytics →**](https://github.com/simogenna/private-markets-analytics) | **quant-portfolio-research→** *(https://github.com/simogenna/quant-portfolio-research)* | **alt-data-private-capital →** *(https://github.com/simogenna/alt-data-private-capital)* |
+| Forecast capital calls and distributions, measure liquidity at risk | Build multi-asset portfolios and size their risk | Use market data and text to estimate private valuations before they are reported |
+| Takahashi–Alexander model, Monte Carlo fan charts, commitment pacing | Black-Litterman, risk parity, minimum variance, efficient frontier | Nowcasting with ridge, gradient boosting and TF-IDF |
+| NAV de-smoothing, PME and Direct Alpha, secondaries pricing | VaR, Expected Shortfall, GARCH, walk-forward backtests with purged CV | Working paper on alternative data for private capital |
+| [**private-markets-analytics →**](https://github.com/simogenna/private-markets-analytics) | [**quant-portfolio-research →**](https://github.com/simogenna/quant-portfolio-research) | [**alt-data-private-capital →**](https://github.com/simogenna/alt-data-private-capital) |
+
+How they connect: the **de-smoothing** in the first repository gives private assets their
+true volatility, which the **portfolio models** in the second need to allocate correctly;
+the **reporting lag** that de-smoothing corrects after the fact is what the **nowcasting**
+in the third tries to anticipate.
+
+Every repository is tested on each commit, runs on simulated or public data only, and
+states its limits in the README.
 
 ### Toolkit
 
@@ -35,9 +50,11 @@ allocation, liquidity and risk decisions.
 
 ### Background
 
-MSc Finance & Banking, Tor Vergata · Master in Finance, Insurance & Risk Management,
-Collegio Carlo Alberto (quantitative finance) · BSc, University of Bologna
-
-Previously: Venture Capital at PwC Italy · Teaching Assistant at Tor Vergata
+- **Education:** MSc Finance & Banking, Tor Vergata (thesis on climate finance under NGFS
+  scenarios) · Master in Finance, Insurance & Risk Management, Collegio Carlo Alberto
+  (quantitative finance) · BSc, University of Bologna
+- **Previously:** Venture Capital at PwC Italy · Teaching Assistant at Tor Vergata
+- **Certifications:** Bloomberg Market Concepts · J.P. Morgan Fixed Income Academy ·
+  MATLAB Associate
 
 [LinkedIn](https://www.linkedin.com/in/simone-genna) · simonege.17@gmail.com · Rome, Italy
