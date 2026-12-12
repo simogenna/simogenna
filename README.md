@@ -23,10 +23,19 @@ allocator needs every day to the research questions behind them.
 | NAV de-smoothing, PME and Direct Alpha, secondaries pricing | VaR, Expected Shortfall, GARCH, walk-forward backtests with purged CV | Working paper on alternative data for private capital |
 | [**private-markets-analytics →**](https://github.com/simogenna/private-markets-analytics) | [**quant-portfolio-research →**](https://github.com/simogenna/quant-portfolio-research) | [**alt-data-private-capital →**](https://github.com/simogenna/alt-data-private-capital) |
 
+**Alpha research, macro and cross-asset.**
+[**systematic-macro-research →**](https://github.com/simogenna/systematic-macro-research)
+Research notes written for an investment committee, on public data refreshed every month:
+equity factors across growth and inflation regimes, duration timing on US Treasuries,
+alpha-versus-beta tests and risk attribution. Every note fixes its main test in advance,
+corrects for the variants tried (Deflated Sharpe Ratio) and ends with a verdict, including
+when the answer is no.
+
 How they connect: the **de-smoothing** in the first repository gives private assets their
 true volatility, which the **portfolio models** in the second need to allocate correctly;
 the **reporting lag** that de-smoothing corrects after the fact is what the **nowcasting**
-in the third tries to anticipate.
+in the third tries to anticipate; the **factor models** in the fourth are how any of
+these strategies is tested for genuine alpha.
 
 Every repository is tested on each commit, runs on simulated or public data only, and
 states its limits in the README.
