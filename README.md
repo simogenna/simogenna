@@ -23,6 +23,14 @@ allocator needs every day to the research questions behind them.
 | NAV de-smoothing, PME and Direct Alpha, secondaries pricing | VaR, Expected Shortfall, GARCH, walk-forward backtests with purged CV | Working paper on alternative data for private capital |
 | [**private-markets-analytics →**](https://github.com/simogenna/private-markets-analytics) | [**quant-portfolio-research →**](https://github.com/simogenna/quant-portfolio-research) | [**alt-data-private-capital →**](https://github.com/simogenna/alt-data-private-capital) |
 
+**Private equity and venture capital deals.**
+[**pe-vc-investment-lab →**](https://github.com/simogenna/pe-vc-investment-lab)
+Clearlake's $7.7bn take-private of Dun & Bradstreet rebuilt from SEC filings: LBO with
+private credit financing, DCF and multiples reconciled to the seller adviser's fairness
+opinion, Monte Carlo on returns, and a live-formula Excel model generated from Python and
+checked against it on every commit. Interactive Streamlit dashboard and a short VC toolkit
+(pipeline, VC method, term sheet waterfall, power-law portfolios).
+
 **Alpha research, macro and cross-asset.**
 [**systematic-macro-research →**](https://github.com/simogenna/systematic-macro-research)
 Research notes written for an investment committee, on public data refreshed every month:
