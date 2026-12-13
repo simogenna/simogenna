@@ -39,6 +39,16 @@ alpha-versus-beta tests and risk attribution. Every note fixes its main test in 
 corrects for the variants tried (Deflated Sharpe Ratio) and ends with a verdict, including
 when the answer is no.
 
+**Quant trading and risk research.**
+[**quant-trading-research →**](https://github.com/simogenna/quant-trading-research)
+The quant toolkit tested on decades of real US market data:
+- GJR-GARCH volatility forecasting and VaR backtests (historical, filtered, Monte Carlo)
+  through 2008, 2020 and 2022
+- hidden Markov regime detection read in real time
+- cointegration pairs trading
+- machine learning for industry rotation, with walk-forward training and embargo
+- Bayesian portfolio optimisation against the 1/N benchmark
+
 How they connect: the **de-smoothing** in the first repository gives private assets their
 true volatility, which the **portfolio models** in the second need to allocate correctly;
 the **reporting lag** that de-smoothing corrects after the fact is what the **nowcasting**
